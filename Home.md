@@ -86,7 +86,8 @@ Estos atributos guían tanto el diseño como la implementación del sistema.
 
 ### UML
 
-📌 **Diagrama UML del sistema:**  
+ **Diagrama UML del sistema:**  
+
 ![alt](url) <img width="832" height="641" alt="diseño drawio (2)" src="https://github.com/user-attachments/assets/a345ccba-03bd-41c0-aee8-9be5214e4759" />
 
 
