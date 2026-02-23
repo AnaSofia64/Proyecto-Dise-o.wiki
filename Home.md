@@ -27,7 +27,7 @@ La presentación del proyecto se realiza mediante un **video demostrativo** con 
 - Cómo ParkFlow simplifica el registro de entradas, salidas y cobros.
 - Una demostración breve del funcionamiento general del sistema.
 
- **Video de presentación:** (https://www.youtube.com/watch?v=HIEpZoa6D1E)
+ **Video de presentación:**https://www.youtube.com/watch?v=HIEpZoa6D1E
 
 ---
 
