@@ -161,3 +161,6 @@ Este flujo se ejecuta desde la clase `Main.java`, permitiendo verificar la lógi
 ## 9. Conclusión
 
 ParkFlow demuestra la aplicación práctica de principios SOLID y patrones de diseño en un problema real, logrando un sistema mantenible, extensible y alineado con buenas prácticas de ingeniería de software. El proyecto sienta bases sólidas para futuras extensiones como persistencia en base de datos, integración web y despliegue en producción.
+
+## 10. Adicionales
+- LINK FIGMA FRONT_VIEW: https://www.figma.com/design/lzqDhzwhprifXqrRjUsh3d/Dise%C3%B1o-ParkingSpot?node-id=0-1&t=f7Ubp4le5roUrhxE-1
