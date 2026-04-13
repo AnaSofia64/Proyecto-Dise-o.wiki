@@ -32,6 +32,7 @@ En los campus universitarios, la gestión de parqueaderos suele realizarse de fo
 Estas dificultades afectan tanto a estudiantes y visitantes como al personal encargado del control, generando congestión, inconformidad y desorganización operativa.
  
  Video demostrativo (Entrega 1):https://www.youtube.com/watch?v=HIEpZoa6D1E
+
  Diseño Figma:https://www.figma.com/design/lzqDhzwhprifXqrRjUsh3d/Dise%C3%B1o-ParkingSpot?node-id=0-1&t=f7Ubp4le5roUrhxE-1
  
 ---
@@ -372,8 +373,8 @@ El flujo completo de pago demuestra los patrones:
  
 | Nombre | Rol |
 |---|---|
-| Ana Sofía Rodríguez Ferro | Diseño UML y lógica de negocio |
-| Juan Camilo Silva Velasco | Implementación de patrones y backend |
+| Ana Sofía Rodríguez Ferro | Diseño UML y lógica de negocio y Frontend |
+| Juan Camilo Silva Velasco | Implementación de patrones y Backend |
 | Santiago Barrera | Creatividad y presentación |
  
 ---
