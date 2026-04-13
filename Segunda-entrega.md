@@ -7,21 +7,21 @@
  
 ## Tabla de Contenidos
  
-- [Presentación del Proyecto](#-presentación-del-proyecto)
-- [Solución Propuesta](#-solución-propuesta)
-- [Stack Tecnológico](#-stack-tecnológico)
-- [Arquitectura y Patrones de Diseño](#-arquitectura-y-patrones-de-diseño)
-- [Principios SOLID](#-principios-solid)
-- [Seguridad — JWT + Spring Security](#-seguridad--jwt--spring-security)
-- [Resiliencia — Circuit Breaker + Retry](#-resiliencia--circuit-breaker--retry)
-- [Observabilidad — Prometheus, Grafana y Jaeger](#-observabilidad--prometheus-grafana-y-jaeger)
-- [Base de Datos — Supabase PostgreSQL](#-base-de-datos--supabase-postgresql)
-- [Estructura del Proyecto](#-estructura-del-proyecto)
-- [Endpoints del Backend](#-endpoints-del-backend)
-- [Roles y Flujos](#-roles-y-flujos)
-- [Cómo Correr el Proyecto](#-cómo-correr-el-proyecto)
-- [Pruebas en Vivo](#-pruebas-en-vivo)
-- [Equipo](#-equipo)
+- Presentación del Proyecto
+- Solución Propuesta
+- Stack Tecnológico
+- Arquitectura y Patrones de Diseño
+- Principios SOLID
+- Seguridad — JWT + Spring Security
+- Resiliencia — Circuit Breaker + Retry
+- Observabilidad — Prometheus, Grafana y Jaeger
+- Base de Datos — Supabase PostgreSQL
+- Estructura del Proyecto
+- Endpoints del Backend
+- Roles y Flujos
+- Cómo Correr el Proyecto
+- Pruebas en Vivo
+- Equipo
  
 ---
  
@@ -31,8 +31,8 @@ En los campus universitarios, la gestión de parqueaderos suele realizarse de fo
  
 Estas dificultades afectan tanto a estudiantes y visitantes como al personal encargado del control, generando congestión, inconformidad y desorganización operativa.
  
- **Video demostrativo (Entrega 1):** (https://www.youtube.com/watch?v=HIEpZoa6D1E)  
- **Diseño Figma:** (https://www.figma.com/design/lzqDhzwhprifXqrRjUsh3d/Dise%C3%B1o-ParkingSpot?node-id=0-1&t=f7Ubp4le5roUrhxE-1)
+ Video demostrativo (Entrega 1):https://www.youtube.com/watch?v=HIEpZoa6D1E
+ Diseño Figma:https://www.figma.com/design/lzqDhzwhprifXqrRjUsh3d/Dise%C3%B1o-ParkingSpot?node-id=0-1&t=f7Ubp4le5roUrhxE-1
  
 ---
  
@@ -83,7 +83,8 @@ Estas dificultades afectan tanto a estudiantes y visitantes como al personal enc
  
 ### Diagrama UML
  
-> *(Insertar diagrama UML aquí)*
+ <img width="1818" height="1063" alt="UML PARKFLOW drawio" src="https://github.com/user-attachments/assets/a00e220a-d7b1-4588-8fb4-fb05d2cb181a" />
+
  
 ### Patrones implementados
  
